@@ -1,6 +1,7 @@
 // Draws every card in light and dark, then writes README.md
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { runInNewContext } from 'node:vm';
 import sharp from 'sharp';
 import * as icons from 'simple-icons';
 import subsetFont from 'subset-font';
@@ -9,6 +10,23 @@ const here = new URL('./', import.meta.url);
 const read = (path) => readFile(new URL(path, here)).catch(() => null);
 const config = JSON.parse(await read('config.json'));
 const saved = await read('data/github.json');
+
+// The website's project list, so a project only has to be added once
+async function readProjects() {
+  const site = config.site;
+  const page = String((await read('../docs/index.html')) ?? '');
+  const taken = new Set([...page.matchAll(/ id="([^"$]+)"/g)].map((match) => match[1]));
+  const sandbox = { window: {} };
+  runInNewContext(String(await read('../docs/projects.js')), sandbox, { filename: 'docs/projects.js', timeout: 1000 });
+  return sandbox.window.PROJECTS.filter((project) => project?.name).map((project, i) => {
+    let id = (project.id || project.name).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || `project-${i + 1}`;
+    while (taken.has(id)) id += '-x';
+    taken.add(id);
+    const [language, ...tags] = project.tags ?? [];
+    return { name: project.name, link: `${site}#${id}`, description: project.summary ?? '', language, tags: tags.slice(0, 3) };
+  });
+}
+config.projects = [...(await readProjects()), config.portfolio];
 const photo = await read(config.photo);
 
 const fontPath = '../node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-';
@@ -452,18 +470,23 @@ async function drawHeading(theme) {
 }
 
 async function drawProject(theme, project, width) {
-  const lines = wrap(project.description, Math.floor((width - 72) / 11.500));
+  let lines = wrap(project.description, Math.floor((width - 72) / 11.5));
+  const room = width > 1000 ? 2 : 4;
+  if (lines.length > room) lines = [...lines.slice(0, room - 1), `${lines[room - 1].slice(0, 44)}…`];
   const height = width > 1000 ? 196 : 262;
   const main = theme.languages[project.language === 'Python' ? 0 : project.language === 'TypeScript' ? 1 : 2];
-  let body = `<g ${at(0.1, 'fade')}>${text(36, 58, project.name, { size: 29, fill: theme.text, bold: true })}</g>`;
+  let body = `<g ${at(0.1, 'fade')}>${text(36, 58, project.name, { size: Math.min(29, Math.floor((width - 150) / project.name.length / 0.6)), fill: theme.text, bold: true })}</g>`;
   for (let i = 0; i < 9; i += 1) body += box(width - 36 - (3 - (i % 3)) * 17, 31 + Math.floor(i / 3) * 17, 14, theme.squares[[2, 3, 4, 1, 2, 3, 0, 1, 2][i]], at(0.2 + (i % 3 + 2 - Math.floor(i / 3)) * 0.18));
   lines.forEach((value, i) => { body += text(36, 98 + i * 28, value, { size: 19, fill: theme.dim, extra: at(0.4 + i * 0.16, 'fade') }); });
   let x = 36;
   const y = height - 34;
-  body += `<g ${at(0.9, 'fade')}>${box(x, y - 14, 16, main)}${text(x + 25, y, project.language, { size: 18, fill: theme.text })}</g>`;
-  x += 25 + project.language.length * 10.8 + 22;
+  if (project.language) {
+    body += `<g ${at(0.9, 'fade')}>${box(x, y - 14, 16, main)}${text(x + 25, y, project.language, { size: 18, fill: theme.text })}</g>`;
+    x += 25 + project.language.length * 10.8 + 22;
+  }
   project.tags.forEach((tag, i) => {
     const wide = tag.length * 10.2 + 24;
+    if (x + wide > width - 30) return;
     body += `<g ${at(1.1 + i * 0.16)}><rect x="${num(x)}" y="${y - 22}" width="${num(wide)}" height="32" rx="8" fill="${theme.squares[0]}"/>${text(x + wide / 2, y, tag, { size: 17, fill: theme.accent, anchor: 'middle' })}</g>`;
     x += wide + 9;
   });

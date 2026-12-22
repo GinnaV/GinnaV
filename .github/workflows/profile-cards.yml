@@ -9,6 +9,7 @@ on:
     paths:
       - 'profile/**'
       - '!profile/cards/**'
+      - 'docs/projects.js'
       - 'package-lock.json'
       - '.github/workflows/profile-cards.yml'
 

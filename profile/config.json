@@ -15,29 +15,14 @@
     { "message": "start BEng Computing at Edinburgh Napier", "date": "2023" }
   ],
   "stack": ["Python", "Java", "TypeScript", "JavaScript", "C#", "C++", "React", "Node.js", "D3.js", "Flask", "Power BI", "PostgreSQL", "Docker", "Git", "Linux", "Three.js"],
-  "projects": [
-    {
-      "name": "Photo to flowchart",
-      "link": "https://ginnav.github.io/GinnaV/#flowchart",
-      "description": "Runs a photo of a hand-drawn flowchart through several recognition models and merges their answers by majority vote. Honours project, in progress.",
-      "language": "Python",
-      "tags": ["Qwen2.5-VL", "DeTikZify", "HPC"]
-    },
-    {
-      "name": "Margin",
-      "link": "https://ginnav.github.io/GinnaV/#margin",
-      "description": "A study app with tasks, a focus timer, notes, PDFs and LaTeX in one window. Saved on your own machine first. In development.",
-      "language": "TypeScript",
-      "tags": ["Electron", "React", "PostgreSQL"]
-    },
-    {
-      "name": "My portfolio",
-      "link": "https://ginnav.github.io/GinnaV/",
-      "description": "My work in more detail, with a flowchart demo to try and a search of my skills.",
-      "language": "HTML",
-      "tags": ["Animated", "One file", "No framework"]
-    }
-  ],
+  "site": "https://ginnav.github.io/GinnaV/",
+  "portfolio": {
+    "name": "My portfolio",
+    "link": "https://ginnav.github.io/GinnaV/",
+    "description": "My work in more detail, with a flowchart demo to try and a search of my skills.",
+    "language": "HTML",
+    "tags": ["Animated", "Interactive", "No framework"]
+  },
   "links": [
     { "label": "Portfolio", "icon": "globe", "url": "https://ginnav.github.io/GinnaV/" },
     { "label": "GitHub", "icon": "github", "url": "https://github.com/GinnaV?tab=repositories" },
