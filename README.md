@@ -1,24 +1,15 @@
-<a href="https://ginnav.github.io/GinnaV/"><img src="assets/header.svg" alt="Vaishnavi Ginna" width="100%"></a>
-
-I'm a final-year Computing student at Edinburgh Napier and an IT Project Assistant at Forth Ports. I build full-stack, data and AI projects, and I'm looking for a graduate role from summer 2027.
-
-**[Portfolio](https://ginnav.github.io/GinnaV/)** &nbsp; **[LinkedIn](https://www.linkedin.com/in/vaishnavi-ginna)** &nbsp; **[Email](mailto:vaishnaviginnas@gmail.com)**
-
-## What I'm working on
-
-<table>
-<tr><td width="110"><img src="assets/flow.svg" width="84" alt=""></td><td><b>Photo to flowchart</b> (Honours project, in progress)<br>Runs a photo of a hand-drawn flowchart through several recognition models and merges their answers by majority vote.<br><sub>Python, Qwen2.5-VL, DeTikZify, Flowmind2Digital</sub></td></tr>
-<tr><td><img src="assets/book.svg" width="84" alt=""></td><td><b>Margin</b><br>A desktop study app with tasks, a focus timer, notes, PDFs and LaTeX in one window. Data stays on your machine, with an optional sync server.<br><sub>Electron, React, SQLite, TypeScript, PostgreSQL, Docker</sub></td></tr>
-</table>
-
-## Tools I use
-
-| | |
-|---|---|
-| **Languages** | Python, Java, TypeScript, JavaScript, SQL, C#, C++, C, Haskell |
-| **Web** | React, Node.js, D3.js, Flask, Three.js, Socket.io, Tailwind CSS |
-| **Data and AI** | Power BI, Power Automate, openpyxl, Qwen2.5-VL, DistilBART |
-| **Platform** | Docker, Git, Linux, MySQL, PostgreSQL |
-| **Testing and security** | Regression testing, UAT, unit testing, Kali Linux, Wazuh |
-
-Away from the keyboard I'm co-treasurer of Napier Women in Tech and a programme representative.
+<!-- Made by profile/render.mjs. Edit profile/config.json, not this file. -->
+<p align="center">
+<a href="https://ginnav.github.io/GinnaV/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="Vaishnavi Ginna. Software, data and AI developer, Scotland, UK. Open to graduate roles, summer 2027."></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me: build Margin, a study app for desktop and phone (now); merge flowchart recognition models for my Honours project (now); test port systems and build Power BI dashboards at Forth Ports (2025); join Forth Ports as a summer IT intern (2024); start BEng Computing at Edinburgh Napier (2023)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Tools I use: Python, Java, TypeScript, JavaScript, C#, C++, React, Node.js, D3.js, Flask, Power BI, PostgreSQL, Docker, Git, Linux, Three.js"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
+<a href="https://ginnav.github.io/GinnaV/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-photo-to-flowchart-dark.svg"><img src="profile/cards/project-photo-to-flowchart-light.svg" width="49%" alt="Photo to flowchart: Runs a photo of a hand-drawn flowchart through several recognition models and merges their answers by majority vote. Honours project, in progress."></picture></a>
+<a href="https://ginnav.github.io/GinnaV/#margin"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-margin-dark.svg"><img src="profile/cards/project-margin-light.svg" width="49%" alt="Margin: A study app with tasks, a focus timer, notes, PDFs and LaTeX in one window. Saved on your own machine first. In development."></picture></a>
+<a href="https://ginnav.github.io/GinnaV/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-my-portfolio-dark.svg"><img src="profile/cards/project-my-portfolio-light.svg" width="100%" alt="My portfolio: My work in more detail, with a flowchart demo to try and a search of my skills."></picture></a>
+<a href="https://ginnav.github.io/GinnaV/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-portfolio-dark.svg"><img src="profile/cards/link-portfolio-light.svg" width="23%" alt="Portfolio"></picture></a>
+<a href="https://github.com/GinnaV?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img src="profile/cards/link-github-light.svg" width="23%" alt="GitHub"></picture></a>
+<a href="https://www.linkedin.com/in/vaishnavi-ginna"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img src="profile/cards/link-linkedin-light.svg" width="23%" alt="LinkedIn"></picture></a>
+<a href="mailto:vaishnaviginnas@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><img src="profile/cards/link-email-light.svg" width="23%" alt="Email"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main: everything up-to-date"></picture>
+</p>

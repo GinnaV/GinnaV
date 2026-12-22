@@ -1,0 +1,47 @@
+{
+  "username": "GinnaV",
+  "name": "VAISHNAVI",
+  "fullName": "Vaishnavi Ginna",
+  "role": "Software, data and AI developer",
+  "location": "Scotland, UK",
+  "status": "Open to graduate roles, summer 2027",
+  "photo": "avatar.jpg",
+  "photoCrop": null,
+  "about": [
+    { "message": "build Margin, a study app for desktop and phone", "date": "now" },
+    { "message": "merge flowchart recognition models for my Honours project", "date": "now" },
+    { "message": "test port systems and build Power BI dashboards at Forth Ports", "date": "2025" },
+    { "message": "join Forth Ports as a summer IT intern", "date": "2024" },
+    { "message": "start BEng Computing at Edinburgh Napier", "date": "2023" }
+  ],
+  "stack": ["Python", "Java", "TypeScript", "JavaScript", "C#", "C++", "React", "Node.js", "D3.js", "Flask", "Power BI", "PostgreSQL", "Docker", "Git", "Linux", "Three.js"],
+  "projects": [
+    {
+      "name": "Photo to flowchart",
+      "link": "https://ginnav.github.io/GinnaV/#work",
+      "description": "Runs a photo of a hand-drawn flowchart through several recognition models and merges their answers by majority vote. Honours project, in progress.",
+      "language": "Python",
+      "tags": ["Qwen2.5-VL", "DeTikZify", "HPC"]
+    },
+    {
+      "name": "Margin",
+      "link": "https://ginnav.github.io/GinnaV/#margin",
+      "description": "A study app with tasks, a focus timer, notes, PDFs and LaTeX in one window. Saved on your own machine first. In development.",
+      "language": "TypeScript",
+      "tags": ["Electron", "React", "PostgreSQL"]
+    },
+    {
+      "name": "My portfolio",
+      "link": "https://ginnav.github.io/GinnaV/",
+      "description": "My work in more detail, with a flowchart demo to try and a search of my skills.",
+      "language": "HTML",
+      "tags": ["Animated", "One file", "No framework"]
+    }
+  ],
+  "links": [
+    { "label": "Portfolio", "icon": "globe", "url": "https://ginnav.github.io/GinnaV/" },
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/GinnaV?tab=repositories" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/vaishnavi-ginna" },
+    { "label": "Email", "icon": "mail", "url": "mailto:vaishnaviginnas@gmail.com" }
+  ]
+}
