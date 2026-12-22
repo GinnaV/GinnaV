@@ -18,7 +18,7 @@
   "projects": [
     {
       "name": "Photo to flowchart",
-      "link": "https://ginnav.github.io/GinnaV/#work",
+      "link": "https://ginnav.github.io/GinnaV/#flowchart",
       "description": "Runs a photo of a hand-drawn flowchart through several recognition models and merges their answers by majority vote. Honours project, in progress.",
       "language": "Python",
       "tags": ["Qwen2.5-VL", "DeTikZify", "HPC"]
