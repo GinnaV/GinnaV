@@ -20,7 +20,7 @@
   "portfolio": {
     "name": "My portfolio",
     "link": "https://ginnav.github.io/GinnaV/",
-    "description": "My work in more detail, with a flowchart demo to try and a search of my skills.",
+    "description": "My work in more detail, with a flowchart demo to try and a star map of my skills.",
     "language": "HTML",
     "tags": ["Animated", "Interactive", "No framework"]
   },

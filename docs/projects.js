@@ -1,27 +1,6 @@
 /*
-  MY PROJECTS
-  This is the only file to edit when you add, change or remove a project.
-  The crane, the list, the project pages, the menu dots and the skill search all fill in from here.
-  The project cards on my GitHub profile use it too, and redraw a minute or two after this file changes.
-
-  To add one: copy a block from { to }, paste it where you want it to appear, and change the text.
-  Only "name" and "summary" are needed. Leave out anything you don't have yet.
-
-  {
-    name: 'My new project',
-    short: 'New project',              // the label on the container, about 12 letters at most
-    kind: 'Personal project',
-    summary: 'One sentence for the list.',
-    about: 'Two or three sentences for the top of its own page.',
-    tags: ['Python', 'React'],
-    picture: 'my-project.png',         // an image saved in this same folder
-    boxes: [
-      { title: 'Built with', rows: { App: 'React', Server: 'Flask' } },
-      { title: 'Where it is', text: 'What works so far, and what comes next.' },
-    ],
-    links: [{ label: 'See the code', url: 'https://github.com/...' }],
-    search: 'extra words people might look for',
-  },
+  The project cards on my GitHub profile. They redraw a minute or two after this file changes.
+  To add one, copy a block from { to } and change the text. The website itself is in index.html.
 */
 window.PROJECTS = [
   {
