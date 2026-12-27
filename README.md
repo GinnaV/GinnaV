@@ -8,6 +8,9 @@
 <a href="https://ginnav.github.io/GinnaV/#digest"><img src="profile/cards/project-morning-digest.svg" width="410" alt="Morning Digest: One short briefing each morning from my inbox, my calendar and the news, with one list of things to do."></a>
 <a href="https://ginnav.github.io/GinnaV/"><img src="profile/cards/project-my-portfolio.svg" width="410" alt="My portfolio: My work in more detail, with Edinburgh’s skyline and a flowchart demo to try."></a>
 <picture><source media="(max-width: 600px)" srcset="profile/cards/skills-phone.svg"><img src="profile/cards/skills.svg" width="100%" alt="Skills, as twelve illustrated cards: Python, JavaScript, TypeScript, Java; SQL, PostgreSQL; Power BI and DAX, Power Automate; Running AI models; React, Node.js, FastAPI; Automated tests, Regression testing; Git and GitHub Actions, Docker, Linux; Communication; Teamwork; Leadership; Problem solving; Organisation. I’ve also used C#, C++, D3.js, Flask, Three.js."></picture>
+<img src="profile/cards/stats.svg" width="410" alt="61 commits, 0 pull requests, 31 issues, 1 stars, 4 repos">
+<img src="profile/cards/languages.svg" width="410" alt="Languages: Jupyter Notebook 28%, Python 28%, JavaScript 21%, HTML 17%, CSS 6%">
+<img src="profile/cards/streak.svg" width="100%" alt="1435 contributions in the past year">
 <a href="mailto:vaishnaviginnas@gmail.com"><img src="profile/cards/contact.svg" width="100%" alt="Get in touch. I’m applying for graduate software, data and AI roles starting in summer 2027. Email is the quickest way to reach me. vaishnaviginnas@gmail.com"></a>
 <a href="https://ginnav.github.io/GinnaV/"><img src="profile/cards/link-portfolio.svg" width="32%" alt="Portfolio"></a>
 <a href="https://github.com/GinnaV?tab=repositories"><img src="profile/cards/link-github.svg" width="32%" alt="GitHub"></a>
