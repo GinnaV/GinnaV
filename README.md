@@ -1,18 +1,15 @@
 <!-- Made by profile/render.mjs. Edit profile/config.json, not this file. -->
 <p align="center">
-<a href="https://ginnav.github.io/GinnaV/"><picture><source media="(max-width: 600px)" srcset="profile/cards/header-phone.svg"><img src="profile/cards/header.svg" width="100%" alt="Vaishnavi Ginna. Software, data and AI. Available for graduate roles from summer 2027. The Edinburgh skyline at night."></picture></a>
-<picture><source media="(max-width: 600px)" srcset="profile/cards/experience-phone.svg"><img src="profile/cards/experience.svg" width="100%" alt="Experience. Four roles at Forth Ports, alongside my degree since 2024. BI Project Assistant (Now, since November 2026): Refine Power BI reports, fix DAX problems and clean the datasets behind them. IT Project Assistant (June 2025 to November 2026): Regression tested 5 business systems and automated workbook checks in Python. Trainee IT Support Technician (September 2024 to June 2025): Answered support calls, and ran 3 workshops for more than 30 staff. Summer IT Intern (May to September 2024): Turned paper forms into e-forms, and led the rollout of a project-tracking tool. Next: a graduate role, summer 2027."></picture>
+<a href="https://ginnav.github.io/GinnaV/"><img src="profile/cards/header.svg" width="100%" alt="Vaishnavi Ginna. Software, data and AI developer, Scotland, UK. Open to graduate roles, summer 2027."></a>
+<img src="profile/cards/about.svg" width="100%" alt="About me: build Margin, a study app for desktop and phone (now); merge flowchart recognition models for my Honours project (now); refine Power BI reports and clean up data at Forth Ports (now); test port systems as an IT Project Assistant at Forth Ports (2025); join Forth Ports as a summer IT intern (2024); start BEng Computing at Edinburgh Napier (2023)">
+<img src="profile/cards/stack.svg" width="100%" alt="Tools I use: Python, Java, TypeScript, JavaScript, C#, C++, React, Node.js, D3.js, Flask, Power BI, PostgreSQL, Docker, Git, Linux, Three.js">
 <img src="profile/cards/projects.svg" width="100%" alt="Projects">
-<a href="https://ginnav.github.io/GinnaV/#margin"><img src="profile/cards/project-margin.svg" width="410" alt="Margin: A study app that keeps tasks, a focus timer, notes, PDFs and LaTeX in one window."></a>
-<a href="https://ginnav.github.io/GinnaV/#flowchart"><img src="profile/cards/project-photo-to-flowchart.svg" width="410" alt="Photo to flowchart: Several AI models read a photo of a hand-drawn flowchart, and a majority vote merges their answers."></a>
-<a href="https://ginnav.github.io/GinnaV/#digest"><img src="profile/cards/project-morning-digest.svg" width="410" alt="Morning Digest: One short briefing each morning from my inbox, my calendar and the news, with one list of things to do."></a>
-<a href="https://ginnav.github.io/GinnaV/"><img src="profile/cards/project-my-portfolio.svg" width="410" alt="My portfolio: My work in more detail, with Edinburgh’s skyline and a flowchart demo to try."></a>
-<picture><source media="(max-width: 600px)" srcset="profile/cards/skills-phone.svg"><img src="profile/cards/skills.svg" width="100%" alt="Skills, as twelve illustrated cards: Python, JavaScript, TypeScript, Java; SQL, PostgreSQL; Power BI and DAX, Power Automate; Running AI models; React, Node.js, FastAPI; Automated tests, Regression testing; Git and GitHub Actions, Docker, Linux; Communication; Teamwork; Leadership; Problem solving; Organisation. I’ve also used C#, C++, D3.js, Flask, Three.js."></picture>
-<img src="profile/cards/stats.svg" width="410" alt="61 commits, 0 pull requests, 31 issues, 1 stars, 4 repos">
-<img src="profile/cards/languages.svg" width="410" alt="Languages: Jupyter Notebook 28%, Python 28%, JavaScript 21%, HTML 17%, CSS 6%">
-<img src="profile/cards/streak.svg" width="100%" alt="1435 contributions in the past year">
-<a href="mailto:vaishnaviginnas@gmail.com"><img src="profile/cards/contact.svg" width="100%" alt="Get in touch. I’m applying for graduate software, data and AI roles starting in summer 2027. Email is the quickest way to reach me. vaishnaviginnas@gmail.com"></a>
-<a href="https://ginnav.github.io/GinnaV/"><img src="profile/cards/link-portfolio.svg" width="32%" alt="Portfolio"></a>
-<a href="https://github.com/GinnaV?tab=repositories"><img src="profile/cards/link-github.svg" width="32%" alt="GitHub"></a>
-<a href="https://www.linkedin.com/in/vaishnavi-ginna"><img src="profile/cards/link-linkedin.svg" width="32%" alt="LinkedIn"></a>
+<a href="https://ginnav.github.io/GinnaV/#flowchart"><img src="profile/cards/project-photo-to-flowchart.svg" width="49%" alt="Photo to flowchart: Several AI models read a photo of a hand-drawn flowchart, and a majority vote merges their answers."></a>
+<a href="https://ginnav.github.io/GinnaV/#margin"><img src="profile/cards/project-margin.svg" width="49%" alt="Margin: A study app that keeps tasks, a focus timer, notes, PDFs and LaTeX in one window."></a>
+<a href="https://ginnav.github.io/GinnaV/"><img src="profile/cards/project-my-portfolio.svg" width="100%" alt="My portfolio: My work in more detail, with a flowchart demo to try."></a>
+<a href="https://ginnav.github.io/GinnaV/"><img src="profile/cards/link-portfolio.svg" width="23%" alt="Portfolio"></a>
+<a href="https://github.com/GinnaV?tab=repositories"><img src="profile/cards/link-github.svg" width="23%" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/vaishnavi-ginna"><img src="profile/cards/link-linkedin.svg" width="23%" alt="LinkedIn"></a>
+<a href="mailto:vaishnaviginnas@gmail.com"><img src="profile/cards/link-email.svg" width="23%" alt="Email"></a>
+<img src="profile/cards/footer.svg" width="100%" alt="git push origin main: everything up-to-date">
 </p>

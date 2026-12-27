@@ -1,84 +1,33 @@
 {
   "username": "GinnaV",
+  "name": "VAISHNAVI",
   "fullName": "Vaishnavi Ginna",
-  "role": "Software, data and AI",
+  "role": "Software, data and AI developer",
   "location": "Scotland, UK",
-  "status": "Available for graduate roles from summer 2027",
+  "status": "Open to graduate roles, summer 2027",
+  "photo": "avatar.jpg",
+  "photoCrop": null,
+  "about": [
+    { "message": "build Margin, a study app for desktop and phone", "date": "now" },
+    { "message": "merge flowchart recognition models for my Honours project", "date": "now" },
+    { "message": "refine Power BI reports and clean up data at Forth Ports", "date": "now" },
+    { "message": "test port systems as an IT Project Assistant at Forth Ports", "date": "2025" },
+    { "message": "join Forth Ports as a summer IT intern", "date": "2024" },
+    { "message": "start BEng Computing at Edinburgh Napier", "date": "2023" }
+  ],
+  "stack": ["Python", "Java", "TypeScript", "JavaScript", "C#", "C++", "React", "Node.js", "D3.js", "Flask", "Power BI", "PostgreSQL", "Docker", "Git", "Linux", "Three.js"],
   "site": "https://ginnav.github.io/GinnaV/",
   "portfolio": {
     "name": "My portfolio",
-    "kind": "Personal website",
-    "summary": "My work in more detail, with Edinburgh’s skyline and a flowchart demo to try.",
-    "tags": [
-      "HTML",
-      "CSS",
-      "JavaScript"
-    ],
-    "link": "https://ginnav.github.io/GinnaV/"
+    "link": "https://ginnav.github.io/GinnaV/",
+    "description": "My work in more detail, with a flowchart demo to try.",
+    "language": "HTML",
+    "tags": ["Animated", "Interactive", "No framework"]
   },
   "links": [
-    {
-      "label": "Portfolio",
-      "icon": "globe",
-      "url": "https://ginnav.github.io/GinnaV/"
-    },
-    {
-      "label": "GitHub",
-      "icon": "github",
-      "url": "https://github.com/GinnaV?tab=repositories"
-    },
-    {
-      "label": "LinkedIn",
-      "icon": "linkedin",
-      "url": "https://www.linkedin.com/in/vaishnavi-ginna"
-    }
-  ],
-  "experience": {
-    "intro": "Four roles at Forth Ports, alongside my degree since 2024",
-    "next": "Next: a graduate role, summer 2027",
-    "jobs": [
-      {
-        "when": "Now, since November 2026",
-        "role": "BI Project Assistant",
-        "text": "Refine Power BI reports, fix DAX problems and clean the datasets behind them."
-      },
-      {
-        "when": "June 2025 to November 2026",
-        "role": "IT Project Assistant",
-        "text": "Regression tested 5 business systems and automated workbook checks in Python."
-      },
-      {
-        "when": "September 2024 to June 2025",
-        "role": "Trainee IT Support Technician",
-        "text": "Answered support calls, and ran 3 workshops for more than 30 staff."
-      },
-      {
-        "when": "May to September 2024",
-        "role": "Summer IT Intern",
-        "text": "Turned paper forms into e-forms, and led the rollout of a project-tracking tool."
-      }
-    ]
-  },
-  "alsoUsed": [
-    "C#",
-    "C++",
-    "D3.js",
-    "Flask",
-    "Three.js"
-  ],
-  "projects": [
-    {
-      "id": "digest",
-      "name": "Morning Digest",
-      "kind": "Personal project, first version working",
-      "summary": "One short briefing each morning from my inbox, my calendar and the news, with one list of things to do.",
-      "tags": [
-        "Python",
-        "FastAPI",
-        "SQLite"
-      ]
-    }
-  ],
-  "contact": "I’m applying for graduate software, data and AI roles starting in summer 2027. Email is the quickest way to reach me.",
-  "email": "vaishnaviginnas@gmail.com"
+    { "label": "Portfolio", "icon": "globe", "url": "https://ginnav.github.io/GinnaV/" },
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/GinnaV?tab=repositories" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/vaishnavi-ginna" },
+    { "label": "Email", "icon": "mail", "url": "mailto:vaishnaviginnas@gmail.com" }
+  ]
 }
