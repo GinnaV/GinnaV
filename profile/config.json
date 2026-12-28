@@ -1,33 +1,103 @@
 {
   "username": "GinnaV",
-  "name": "VAISHNAVI",
   "fullName": "Vaishnavi Ginna",
-  "role": "Software, data and AI developer",
+  "role": "Software, data and AI",
   "location": "Scotland, UK",
-  "status": "Open to graduate roles, summer 2027",
-  "photo": "avatar.jpg",
-  "photoCrop": null,
-  "about": [
-    { "message": "build Margin, a study app for desktop and phone", "date": "now" },
-    { "message": "merge flowchart recognition models for my Honours project", "date": "now" },
-    { "message": "refine Power BI reports and clean up data at Forth Ports", "date": "now" },
-    { "message": "test port systems as an IT Project Assistant at Forth Ports", "date": "2025" },
-    { "message": "join Forth Ports as a summer IT intern", "date": "2024" },
-    { "message": "start BEng Computing at Edinburgh Napier", "date": "2023" }
+  "status": "Available for graduate roles from summer 2027",
+  "stack": [
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "Java",
+    "C#",
+    "C++",
+    "SQL",
+    "PostgreSQL",
+    "Power BI",
+    "Power Automate",
+    "React",
+    "Node.js",
+    "FastAPI",
+    "Flask",
+    "D3.js",
+    "Three.js",
+    "Docker",
+    "Git",
+    "GitHub Actions",
+    "Linux"
   ],
-  "stack": ["Python", "Java", "TypeScript", "JavaScript", "C#", "C++", "React", "Node.js", "D3.js", "Flask", "Power BI", "PostgreSQL", "Docker", "Git", "Linux", "Three.js"],
   "site": "https://ginnav.github.io/GinnaV/",
   "portfolio": {
     "name": "My portfolio",
     "link": "https://ginnav.github.io/GinnaV/",
     "description": "My work in more detail, with a flowchart demo to try.",
     "language": "HTML",
-    "tags": ["Animated", "Interactive", "No framework"]
+    "tags": [
+      "Animated",
+      "Interactive",
+      "No framework"
+    ]
   },
   "links": [
-    { "label": "Portfolio", "icon": "globe", "url": "https://ginnav.github.io/GinnaV/" },
-    { "label": "GitHub", "icon": "github", "url": "https://github.com/GinnaV?tab=repositories" },
-    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/vaishnavi-ginna" },
-    { "label": "Email", "icon": "mail", "url": "mailto:vaishnaviginnas@gmail.com" }
+    {
+      "label": "Portfolio",
+      "icon": "globe",
+      "url": "https://ginnav.github.io/GinnaV/"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/GinnaV?tab=repositories"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/vaishnavi-ginna"
+    },
+    {
+      "label": "Email",
+      "icon": "mail",
+      "url": "mailto:vaishnaviginnas@gmail.com"
+    }
+  ],
+  "first": "Margin",
+  "moreProjects": [
+    {
+      "name": "Morning Digest",
+      "link": "https://ginnav.github.io/GinnaV/#digest",
+      "description": "One short briefing each morning from my inbox, my calendar and the news, with one list of things to do.",
+      "language": "Python",
+      "tags": [
+        "FastAPI",
+        "SQLite"
+      ]
+    }
+  ],
+  "lead": "Final-year Computing student at Edinburgh Napier, and BI Project Assistant.",
+  "headlines": [
+    {
+      "date": "Now",
+      "text": "Builds Margin, a study app for desktop and phone"
+    },
+    {
+      "date": "Now",
+      "text": "Merges flowchart recognition models for Honours project"
+    },
+    {
+      "date": "Now",
+      "text": "Refines Power BI reports and cleans up the data behind them"
+    },
+    {
+      "date": "2025",
+      "text": "Tests business systems as an IT Project Assistant"
+    },
+    {
+      "date": "2024",
+      "text": "Begins work as a summer IT intern"
+    },
+    {
+      "date": "2023",
+      "text": "Starts BEng Computing at Edinburgh Napier"
+    }
   ]
 }
