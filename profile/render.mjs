@@ -1,7 +1,6 @@
 // Prints my GitHub profile as a newspaper, with a day edition for light mode and
 // a night edition for dark mode, then writes README.md
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
-import { runInNewContext } from 'node:vm';
 import * as icons from 'simple-icons';
 import subsetFont from 'subset-font';
 
@@ -10,26 +9,6 @@ const read = (path) => readFile(new URL(path, here)).catch(() => null);
 const config = JSON.parse(await read('config.json'));
 const widths = JSON.parse(await read('fonts/widths.json'));
 const saved = await read('data/github.json');
-const skyline = JSON.parse(await read('art/skyline.json'));
-
-// The website's project list, so a project only has to be added once
-async function readProjects() {
-  const site = config.site;
-  const page = String((await read('../docs/index.html')) ?? '');
-  const taken = new Set([...page.matchAll(/ id="([^"$]+)"/g)].map((match) => match[1]));
-  const sandbox = { window: {} };
-  runInNewContext(String(await read('../docs/projects.js')), sandbox, { filename: 'docs/projects.js', timeout: 1000 });
-  return sandbox.window.PROJECTS.filter((project) => project?.name).map((project, i) => {
-    let id = (project.id || project.name).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || `project-${i + 1}`;
-    while (taken.has(id)) id += '-x';
-    taken.add(id);
-    const [language, ...tags] = project.tags ?? [];
-    return { name: project.name, link: `${site}#${id}`, description: project.summary ?? '', language, tags: tags.slice(0, 3) };
-  });
-}
-const listed = [...(await readProjects()), ...(config.moreProjects ?? [])];
-listed.sort((a, b) => (b.name === config.first) - (a.name === config.first));
-config.projects = [...listed, config.portfolio];
 
 // GitHub shows the day edition in light mode and the night edition in dark mode
 const EDITIONS = {
@@ -330,7 +309,7 @@ async function drawStreak() {
 // ---------- projects ----------
 
 async function drawHeading() {
-  return finish(1280, 108, 'Projects', heading('Projects', 1280, 'Press a story to read the rest'));
+  return finish(1280, 108, 'Projects', heading('Projects', 1280));
 }
 
 // A hand-drawn flowchart and the clean one it becomes
@@ -347,16 +326,12 @@ async function drawPicture(id) {
     const lines = Array.from({ length: 11 }, (_, i) => `M0 ${18 + i * 22}H190`).join('');
     return `<filter id="wobble" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence baseFrequency=".03" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="6"/></filter><g transform="translate(46 6) rotate(-4 95 119)"><rect width="190" height="246" fill="${theme === 'light' ? '#fbfaf7' : '#e6e5e0'}" stroke="${C.faint}"/><path d="${lines}" stroke="#a9b4d6" stroke-width="1.2"/><g transform="translate(-14 2) scale(.93)">${drawFlow(true)}</g></g><path d="M262 125H318M303 109L320 125L303 141" fill="none" stroke="${C.blue}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(310 3) scale(.94)">${drawFlow(false)}</g>`;
   }
-  if (id === config.portfolio.name) {
-    const waves = Array.from({ length: 28 }, (_, i) => `M0 ${40 + i * 17}${Array.from({ length: 32 }, (_, n) => `q25 ${n % 2 ? 4 : -4} 50 0`).join('')}`).join('');
-    const layer = (key, fill, stroke, width, extra = '') => `<path d="${skyline[key][0]}" fill="${fill}" stroke="${stroke}" stroke-width="${width}"/>${extra}`;
-    return `<g transform="translate(-116 -36) scale(.45)"><path d="${waves}" fill="none" stroke="${C.pale}" stroke-width="2"/><circle cx="1046" cy="236" r="96" fill="${C.light}"/><circle cx="1046" cy="236" r="60" fill="${theme === 'light' ? C.blue : C.ink}"/>${layer('s1', C.hills[0], C.pale, 2.5)}${layer('s2', C.hills[1], C.pale, 2.5)}${layer('s3', C.hills[2], C.blue, 2)}${layer('s4', C.hills[3], C.ink, 3, `<path d="${skyline.s4[1]}" fill="${C.ink}"/>`)}${layer('s5', C.hills[4], C.blue, 1.6)}</g>`;
-  }
   const image = await read(`art/${id === 'Margin' ? 'margin' : 'digest'}-${theme}.webp`);
   return `<image href="data:image/webp;base64,${image.toString('base64')}" width="558" height="250"/>`;
 }
 
-async function drawProject(project) {
+async function drawProject(project, lead) {
+  if (lead) return drawLead(project);
   const size = 26;
   const [first, rest] = [project.description[0], project.description.slice(1)];
   const inset = measure(first, 'black', 92) + 14;
@@ -365,14 +340,25 @@ async function drawProject(project) {
   body += `<defs><clipPath id="frame"><rect width="558" height="250"/></clipPath></defs><g transform="translate(36 108)"><rect width="558" height="250" fill="${C.light}"/><g clip-path="url(#frame)">${await drawPicture(project.name)}</g><rect width="558" height="250" fill="none" stroke="${C.ink}" stroke-width="2"/></g>`;
   body += text(36, 446, first, { size: 92, font: 'black', fill: C.blue });
   lines.forEach((value, i) => { body += text(36 + (i < 2 ? inset : 0), 402 + i * 36, value, { size }); });
-  body += rule(36, 594, 506, 1, C.faint) + text(36, 538, [project.language, ...project.tags].filter(Boolean).join(', '), { size: 22, font: 'lab', fill: C.soft });
+  body += rule(36, 594, 506, 1, C.faint) + text(36, 538, project.tags.join(', '), { size: 22, font: 'lab', fill: C.soft });
   return finish(630, 562, `${project.name}. ${project.description}`, body);
+}
+
+// The first project runs across the whole page
+async function drawLead(project) {
+  const [first, rest] = [project.description[0], project.description.slice(1)];
+  const inset = measure(first, 'black', 104) + 16;
+  let body = double(36, 1244, 26) + text(36, 104, project.name, { size: 68, font: 'head' }) + text(36, 200, first, { size: 104, font: 'black', fill: C.blue });
+  wrap(rest, 'copy', 31, 600, inset, 2).forEach((value, i) => { body += text(36 + (i < 2 ? inset : 0), 158 + i * 42, value, { size: 31 }); });
+  body += rule(36, 640, 282, 1, C.faint) + text(36, 314, project.tags.join(', '), { size: 24, font: 'lab', fill: C.soft });
+  body += `<g transform="translate(686 60)"><rect width="558" height="250" fill="${C.light}"/>${await drawPicture(project.name)}<rect width="558" height="250" fill="none" stroke="${C.ink}" stroke-width="2"/></g>`;
+  return finish(1280, 340, `${project.name}. ${project.description}`, body);
 }
 
 async function drawLink(link) {
   const wide = 34 + 14 + measure(link.label, 'head', 34);
-  const x = (290 - wide) / 2;
-  return finish(290, 96, link.label, `${drawIcon(link.icon === 'github' ? 'GitHub' : link.icon, x, 31, 34, C.blue)}${text(x + 48, 59, link.label, { size: 34, font: 'head' })}`, { coupon: true });
+  const x = (392 - wide) / 2;
+  return finish(392, 96, link.label, `${drawIcon(link.icon === 'github' ? 'GitHub' : link.icon, x, 31, 34, C.blue)}${text(x + 48, 59, link.label, { size: 34, font: 'head' })}`, { coupon: true });
 }
 
 async function drawFooter() {
@@ -384,15 +370,15 @@ async function drawFooter() {
 
 const slug = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 const cards = [
-  { file: 'header', width: '100%', draw: drawHeader, alt: `${config.fullName}. ${config.role}, ${config.location}. ${config.status}.`, link: config.site },
+  { file: 'header', width: '100%', draw: drawHeader, alt: `${config.fullName}. ${config.role}, ${config.location}. ${config.status}.` },
   { file: 'projects', width: '100%', draw: drawHeading, alt: 'Projects' },
-  ...config.projects.map((project) => ({ file: `project-${slug(project.name)}`, width: '49%', draw: () => drawProject(project), alt: `${project.name}: ${project.description}`, link: project.link })),
+  ...config.projects.map((project, i) => ({ file: `project-${slug(project.name)}`, width: i ? '49%' : '100%', draw: () => drawProject(project, !i), alt: `${project.name}: ${project.description}` })),
   { file: 'about', width: '100%', draw: drawAbout, alt: `Latest headlines: ${config.headlines.map((a) => `${a.text} (${a.date})`).join('; ')}` },
   { file: 'stack', width: '100%', draw: drawStack, alt: `Tools I use: ${config.stack.join(', ')}` },
   { file: 'stats', width: '49%', draw: drawStats, live: true, alt: `${data.commits} commits, ${data.pullRequests} pull requests, ${data.issues} issues, ${data.stars} stars, ${data.repos} repos` },
   { file: 'languages', width: '49%', draw: drawLanguages, live: true, alt: `Languages: ${splitLanguages().map((s) => `${s.name} ${s.count}%`).join(', ')}` },
   { file: 'streak', width: '100%', draw: drawStreak, live: true, alt: `${data.contributions} contributions in the past year` },
-  ...config.links.map((link) => ({ file: `link-${slug(link.label)}`, width: '23%', draw: () => drawLink(link), alt: link.label, link: link.url })),
+  ...config.links.map((link) => ({ file: `link-${slug(link.label)}`, width: '32%', draw: () => drawLink(link), alt: link.label, link: link.url })),
   { file: 'footer', width: '100%', draw: drawFooter, alt: 'Thank you for reading' },
 ];
 
