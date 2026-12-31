@@ -36,38 +36,29 @@
       "label": "LinkedIn",
       "icon": "linkedin",
       "url": "https://www.linkedin.com/in/vaishnavi-ginna"
-    },
-    {
-      "label": "Email",
-      "icon": "mail",
-      "url": "mailto:vaishnaviginnas@gmail.com"
     }
   ],
   "lead": "Final-year Computing student at Edinburgh Napier, and BI Project Assistant.",
-  "headlines": [
+  "roles": [
     {
-      "date": "Now",
-      "text": "Builds Margin, a study app for desktop and phone"
+      "title": "BI Project Assistant",
+      "when": "Now, since November 2026",
+      "what": "Refine existing Power BI reports, add new pages and clean the data behind them."
     },
     {
-      "date": "Now",
-      "text": "Merges flowchart recognition models for Honours project"
+      "title": "IT Project Assistant",
+      "when": "June 2025 to November 2026",
+      "what": "Regression tested 5 business systems and automated the workbook checks in Python."
     },
     {
-      "date": "Now",
-      "text": "Refines Power BI reports and cleans up the data behind them"
+      "title": "Trainee IT Support Technician",
+      "when": "September 2024 to June 2025",
+      "what": "Answered support calls, and ran 3 workshops for more than 30 staff."
     },
     {
-      "date": "2025",
-      "text": "Tests business systems as an IT Project Assistant"
-    },
-    {
-      "date": "2024",
-      "text": "Begins work as a summer IT intern"
-    },
-    {
-      "date": "2023",
-      "text": "Starts BEng Computing at Edinburgh Napier"
+      "title": "Summer IT Intern",
+      "when": "May to September 2024",
+      "what": "Turned paper forms into e-forms and automated the steps behind them."
     }
   ],
   "projects": [
