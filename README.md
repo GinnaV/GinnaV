@@ -1,14 +1,16 @@
-<!-- Made by profile/render.mjs. Edit profile/config.json, not this file. -->
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="Vaishnavi Ginna. Software, data and AI, Scotland, UK. Available for graduate roles from summer 2027."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-margin-dark.svg"><img src="profile/cards/project-margin-light.svg" width="100%" alt="Margin: A study app that keeps tasks, a focus timer, notes, PDFs and LaTeX in one window."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-photo-to-flowchart-dark.svg"><img src="profile/cards/project-photo-to-flowchart-light.svg" width="49%" alt="Photo to flowchart: Several AI models read a photo of a hand-drawn flowchart, and a majority vote merges their answers."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-morning-digest-dark.svg"><img src="profile/cards/project-morning-digest-light.svg" width="49%" alt="Morning Digest: One short briefing each morning from my inbox, my calendar and the news, with one list of things to do."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/experience-dark.svg"><img src="profile/cards/experience-light.svg" width="100%" alt="Experience: BI Project Assistant (Now, since November 2026); IT Project Assistant (June 2025 to November 2026); Trainee IT Support Technician (September 2024 to June 2025); Summer IT Intern (May to September 2024)"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Tools I use: Python, JavaScript, TypeScript, Java, C#, C++, SQL, PostgreSQL, Power BI, Power Automate, React, Node.js, FastAPI, Flask, D3.js, Three.js, Docker, Git, GitHub Actions, Linux"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="100%" alt="Languages: Jupyter Notebook 29%, Python 28%, JavaScript 20%, HTML 17%, CSS 6%. 1,539 contributions in the past year."></picture>
-<a href="https://github.com/GinnaV?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img src="profile/cards/link-github-light.svg" width="49%" alt="GitHub"></picture></a>
-<a href="https://www.linkedin.com/in/vaishnavi-ginna"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img src="profile/cards/link-linkedin-light.svg" width="49%" alt="LinkedIn"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="Thank you for reading"></picture>
-</p>
+## Hi, I'm Vaishnavi 👋
+
+- 🎓 Final-year Computing student at Edinburgh Napier, on track for first-class honours
+- 🔎 Looking for a graduate role in software, data or AI from summer 2027
+- 📊 BI Project Assistant, at the company where I started as a summer IT intern in 2024
+- 🤖 Getting several AI models to agree on hand-drawn flowcharts for my Honours project
+- 🧰 Happiest with Python, SQL, TypeScript, React and Power BI
+- 🌱 Co-treasurer of Napier Women in Tech
+
+### Things I'm building · [say hello on LinkedIn](https://www.linkedin.com/in/vaishnavi-ginna)
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/margin-dark.svg"><img src="images/margin-light.svg" width="250" alt="Margin: one window for everything I study. TypeScript, React, Electron"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/flowchart-dark.svg"><img src="images/flowchart-light.svg" width="250" alt="Photo to flowchart: AI models take a vote. Python, Qwen2.5-VL, Slurm"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/digest-dark.svg"><img src="images/digest-light.svg" width="250" alt="Morning Digest: my whole day on one page. Python, FastAPI, Ollama"></picture>
+
+The code is private for now, but I'm happy to talk you through any of it.
